@@ -8,5 +8,7 @@
 
 ##### Assignment for Wednesday:
 
+#### Class 04 - Wednesday September 17
+
 ##### Student Work:
 
