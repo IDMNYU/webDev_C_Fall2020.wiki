@@ -4,7 +4,7 @@
 * Intro to GitHub
 * Intro to HTML
 
-Assignment for next week:
+##### Assignment for next week:
 1. Sign up for Github + email me yr username. 
 2. Download + install a text editor - VSC, Atom, Sublime
 3. Reading: John Berger -  Ways of Seeing episodes 1, 2, 3, 4 (approx 1 hour 45 minutes), 1972. Take notes. Be prepared to talk about the text in class next week and to prepare a website response the following week. 
