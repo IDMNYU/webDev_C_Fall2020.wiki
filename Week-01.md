@@ -2,7 +2,7 @@
 * Intro to Course
 * What is the web?
 * Intro to GitHub
-* [Notes from class](https://github.com/IDMNYU/webDev_C_Fall2020/tree/master/week01)
+* [This is a link to the syllabus + the notes from class](https://github.com/IDMNYU/webDev_C_Fall2020/tree/master/week01)
 
 ##### Assignment for next week:
 1. Sign up for Github. Make sure to verify your account. Once verified - email me yr username. You will receive another email saying "IDMNYU wants to collaborate" - accept it!
