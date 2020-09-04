@@ -4,3 +4,4 @@
 * Nathan 💩
 * Jia Cheng Li :octocat:
 * Yuhao Yang 🛠️	
+* Brian Lu 🐹 
