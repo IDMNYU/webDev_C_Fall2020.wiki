@@ -5,3 +5,4 @@
 * Jia Cheng Li :octocat:
 * Yuhao Yang 🛠️	
 * Brian Lu 🐹 
+* Katrina Morgan 🥳
