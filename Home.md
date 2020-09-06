@@ -6,3 +6,4 @@
 * Yuhao Yang 🛠️	
 * Brian Lu 🐹 
 * Katrina Morgan 🥳
+* Jelani 🐙 
