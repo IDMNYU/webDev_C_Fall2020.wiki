@@ -7,3 +7,4 @@
 * Brian Lu 🐹 
 * Katrina Morgan 🥳
 * Jelani 🐙 
+* Weileen Chen 🐼
