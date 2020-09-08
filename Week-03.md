@@ -1,7 +1,8 @@
 #### Class 03 - Monday September 14
 * Discuss Ways of Seeing Websites
-##### In Class Exercise:
+* Intro to Unix
 * Clean the Fridge
+
 ##### Assignment for Wednesday:
 
 #### Class 04 - Wednesday September 17
