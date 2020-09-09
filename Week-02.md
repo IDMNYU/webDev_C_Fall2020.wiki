@@ -2,6 +2,7 @@
 * #ScholarStrike Discussion
 * Discuss Ways of Seeing 
 * Intro to < HTML >
+* [Slides from class](https://github.com/IDMNYU/webDev_C_Fall2020/blob/master/week02/week02.pdf)
 
 ##### Assignment for Monday: (Due by 6:00pm Sunday)
 1. Create a response to our #ScholarStrike conversation and / or the Berger “text.” Whatever you are comfortable with. Tell us your thoughts. Did a moment from the Berger videos or our conversation on Monday resonate with you? Do you disagree with something in particular? Did it make you think of something you hadn’t thought previously or a line of questions you wish to pursue? You can also make a more creative/poetic approach if you like using the form (txt, image, interaction). Be prepared to show and talk about your first web pages (either conceptually or technically) in class Monday. 
