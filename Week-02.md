@@ -13,4 +13,4 @@
 
 ##### Student Work:
 * Rebecca - [my great first webpage + the code it is made of](https://twitter.com/rebeccaleopold/status/1303728341145579523)
-* Michelle - [my response to Ways of Seeing](https://docs.google.com/document/d/16sjOgi64z6Ep6DIQTAx_uUmwyYw4UXzf5mrLd0154pw/edit?usp=sharing)
+* Michelle - [my response to ways of seeing](https://docs.google.com/document/d/16sjOgi64z6Ep6DIQTAx_uUmwyYw4UXzf5mrLd0154pw/edit?usp=sharing)
