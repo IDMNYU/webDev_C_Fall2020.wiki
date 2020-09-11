@@ -15,3 +15,4 @@
 * Rebecca - [my great first webpage + the code it is made of](https://twitter.com/rebeccaleopold/status/1303728341145579523)
 * Michelle - [my response to ways of seeing](https://docs.google.com/document/d/16sjOgi64z6Ep6DIQTAx_uUmwyYw4UXzf5mrLd0154pw/edit?usp=sharing)
 * Nathan - [my response to ways of seeing](https://docs.google.com/document/d/1ffQlETvZQSVRM-J98BZ5XIQtFFqpxoSHyGGzoMywo8Y/edit?usp=sharing)
+* Jia Cheng Li [Response to Ways of Seeing + Code](https://docs.google.com/document/d/195dIoccJYmL0dget4yf3wuxOvcP7gYqPbZn9se5tiSg/edit?usp=sharing)
