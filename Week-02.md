@@ -19,3 +19,4 @@
 * Katrina - [Ways of Seeing Response](https://docs.google.com/document/d/1qncyvvxC9oTdmgXOoODb2WaKi3LYEghTicE0_HnWMho/edit?usp=sharing)
 * Brian Lu - [Response to Ways of Seeing + Code](https://docs.google.com/document/d/1TpllnEanG4tdvDn1Ao_8nzZ1MoMIENzeAZ9B8k0bJdo/edit?usp=sharing)
 * Weileen Chen - [Response to Ways of Seeing + Code](https://docs.google.com/document/d/1ClkCWerrOacWbdjEDJK35Yj1Bg-VgycP1fQu0-9vCoM/edit?usp=sharing)
+* Jelani - [Ways of Seeing and ScholarStrike response](https://docs.google.com/document/d/1MeesZEVvxWlpR7IrAtHyNj56f9R_RXqbJb5VCmHUTmI/edit?usp=sharing)
