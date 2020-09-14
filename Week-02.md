@@ -25,3 +25,4 @@
 * Victoria-[Ways of Seeing Response + Code](https://docs.google.com/document/d/1yIK6qvmSqBX9ZlUs2cGudDtrqa0Y1l4XN5COBF-ShrQ/edit?usp=sharing)
 * Denis - [Ways of Seeing Response site & code](https://docs.google.com/document/d/1vXjHktelO0OCweVVuoL_VQyF1NAcBRLX3v8NDJB1Blw/edit?usp=sharing)
 * Cayden- [Ways of Seeing Response and Code](https://docs.google.com/document/d/1MZwxG5kbdyBJQndbBmDU6yG2B-V-fqI5t70M9mhUE-4/edit?usp=sharing)
+* Hayley - [Ways of Seeing Response and Code](https://docs.google.com/document/d/1LU0jZc_VC1ba_9nwNO9zOOYu8i4fIK-tgORXkNDpbrg/edit?usp=sharing) 
