@@ -4,6 +4,11 @@
 * Clean the Fridge
 ##### [Web Dev Fall 2020 Slack Channel Invite](https://join.slack.com/t/nyu-puf2526/shared_invite/zt-h9ulaa8m-gsgQ0VIciNB4KiAz6X4WBA)
 
+###### Unix
+* [Unix Tutorials](http://www.ee.surrey.ac.uk/Teaching/Unix/)
+* [Unix for Windows](https://www.lemoda.net/windows/windows2unix/windows2unix.html)
+* [What is a URL?](https://developer.mozilla.org/en-US/docs/Learn/Common_questions/What_is_a_URL)
+
 ##### Assignment for Wednesday:
 * Sign up for our Slack channel - we're sharing it with the afternoon Web Dev section
 * Finish clean the fridge
