@@ -15,6 +15,7 @@
 * Install Git on your computer
 
 #### Class 04 - Wednesday September 17
+* HTML - Relative vs. Absolute Links
 * Prototyping and Publishing
   * Running a local server
   * Git and Git Pages
