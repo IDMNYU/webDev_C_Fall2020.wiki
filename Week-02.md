@@ -22,3 +22,4 @@
 * Jelani - [Ways of Seeing and ScholarStrike response](https://docs.google.com/document/d/1MeesZEVvxWlpR7IrAtHyNj56f9R_RXqbJb5VCmHUTmI/edit?usp=sharing)
 * Connor - [Ways of Seeing Response + Code](https://docs.google.com/document/d/18mCl54KZ-oJ_SjeL3n9fUPbz_WqUQkRbwpjcGmAblZU/edit?usp=sharing)
 * Caroline - [Ways of Seeing Response + Code](https://docs.google.com/document/d/1ps4hObzuVT-w_rA0Fyc-NBr2Hw-L2VoU0bMr3Mu4YJM/edit?usp=sharing)
+*Victoria-[Ways of Seeing Response + Code](https://docs.google.com/document/d/1yIK6qvmSqBX9ZlUs2cGudDtrqa0Y1l4XN5COBF-ShrQ/edit?usp=sharing)
