@@ -29,4 +29,4 @@
 * Aron - [Ways of Seeing Response + Code](https://docs.google.com/document/d/1dB5Dwe_Rtp-6EuiS46GsjVdcb2U31IbVXTgPon_Y4CE/edit?usp=sharing)
 * jaynaba - [response + ways of seeing](https://docs.google.com/document/d/1o6QAMUU_N3sKFxiOcc7S-pGP1BFNKsi0Q7Ut8ZolMX4/edit?usp=sharing)
 * Alison - [ways of seeing response + code](https://docs.google.com/document/d/10xRfyjPyOXMM0Iz_0b9AJTg93Uf29vN_WpCIYPJKaq8/edit?usp=sharing)
-* Yuhao - [ways of seeing response + code](http://s3.us-east-2.amazonaws.com/y.management/code1/)
+* Yuhao - [ways of seeing response + code](http://y.management.s3-website.us-east-2.amazonaws.com/code1/)
