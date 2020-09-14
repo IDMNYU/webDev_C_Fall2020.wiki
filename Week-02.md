@@ -27,3 +27,4 @@
 * Cayden- [Ways of Seeing Response and Code](https://docs.google.com/document/d/1MZwxG5kbdyBJQndbBmDU6yG2B-V-fqI5t70M9mhUE-4/edit?usp=sharing)
 * Hayley - [Ways of Seeing Response and Code](https://docs.google.com/document/d/1LU0jZc_VC1ba_9nwNO9zOOYu8i4fIK-tgORXkNDpbrg/edit?usp=sharing) 
 * Aron - [Ways of Seeing Response + Code](https://docs.google.com/document/d/1dB5Dwe_Rtp-6EuiS46GsjVdcb2U31IbVXTgPon_Y4CE/edit?usp=sharing)
+* jaynaba - [response + ways of seeing](https://docs.google.com/document/d/1o6QAMUU_N3sKFxiOcc7S-pGP1BFNKsi0Q7Ut8ZolMX4/edit?usp=sharing)
