@@ -6,7 +6,7 @@
 
 ###### Unix
 * [Unix Tutorials](http://www.ee.surrey.ac.uk/Teaching/Unix/)
-* [Unix for Windows](https://www.lemoda.net/windows/windows2unix/windows2unix.html)
+* [Unix Commands](https://www.google.com/search?hl=en&q=unix%20commands)
 * [What is a URL?](https://developer.mozilla.org/en-US/docs/Learn/Common_questions/What_is_a_URL)
 
 ##### Assignment for Wednesday:
