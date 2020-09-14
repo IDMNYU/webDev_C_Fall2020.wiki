@@ -30,4 +30,4 @@
 * jaynaba - [response + ways of seeing](https://docs.google.com/document/d/1o6QAMUU_N3sKFxiOcc7S-pGP1BFNKsi0Q7Ut8ZolMX4/edit?usp=sharing)
 * Alison - [ways of seeing response + code](https://docs.google.com/document/d/10xRfyjPyOXMM0Iz_0b9AJTg93Uf29vN_WpCIYPJKaq8/edit?usp=sharing)
 * Yuhao - [ways of seeing response + code](https://docs.google.com/document/d/1_RE2sdmS1-xcl995hxKW-IP-5i7pWIIFJseX8GFu2XY/edit?usp=sharing) 
-      [visit](http://y.management.s3-website.us-east-2.amazonaws.com/code1/)
+   |   [visit](http://y.management.s3-website.us-east-2.amazonaws.com/code1/)
