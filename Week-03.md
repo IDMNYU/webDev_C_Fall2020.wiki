@@ -18,7 +18,7 @@
 * HTML - Relative vs. Absolute Links
 * Prototyping and Publishing
   * Running a local server
-  * Git and Git Pages
+  * In class: seeing up Git, SSH keys and Git Pages
 
 ##### In Class Exercise:
 * Generating an SSH Key + Setting up Github Pages
