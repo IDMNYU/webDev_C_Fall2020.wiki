@@ -20,8 +20,6 @@
   * Running a local server
   * In class: seeing up Git, SSH keys and Git Pages
 
-##### In Class Exercise:
-* Generating an SSH Key + Setting up Github Pages
 
 ###### This week's readings:   
   * [As We May Think](https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/) - Vannevar Bush, 1945
