@@ -1,5 +1,5 @@
 ### Welcome to the Intro to Web Dev - Section C Fall2020 wiki!
-* Rebecca 💬
+* Rebecca 💬 - [My Great Class Site](http://rebleo.github.io)
 * Michelle 🥰
 * Nathan 💩
 * Jia Cheng Li :octocat:
