@@ -13,7 +13,7 @@
 * Micah 🤐
 * Jaynaba 😗✌️
 * Caroline 
-*Victoria Li
+*Victoria Li💗
 * Cayden 🍦
 * Denis 🤺
 * Aron 👻
