@@ -9,6 +9,7 @@
 * [Unix Commands](https://www.google.com/search?hl=en&q=unix%20commands)
 * [What is a URL?](https://developer.mozilla.org/en-US/docs/Learn/Common_questions/What_is_a_URL)
 
+
 ##### Assignment for Wednesday:
 * Sign up for our Slack channel - we're sharing it with the afternoon Web Dev section
 * Finish clean the fridge
@@ -19,6 +20,7 @@
 * Prototyping and Publishing
   * Running a local server
   * In class: seeing up Git, SSH keys and Git Pages
+  * You might need to do a [Git Config](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup) if your pushing for the first time.
 
 
 ###### This week's readings:   
