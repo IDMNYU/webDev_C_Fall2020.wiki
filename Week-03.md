@@ -37,4 +37,4 @@ Work must be posted on this page by 6pm Sunday. Use our Slack channel to ask one
 * Use our Slack channel to ask one another for debugging help. 
 
 ##### Student Work:
-* Rebecca - [My reading response](https://rebleo.github.io/nyu/s2020/week02/)
+* Rebecca - [My Vannevar Bush + Tim Berners Lee rresponse](https://rebleo.github.io/nyu/s2020/week02/)
