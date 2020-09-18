@@ -2,7 +2,7 @@
 * Rebecca 💬 - [My Great Class Site](http://rebleo.github.io)
 * Michelle 🥰
 * Nathan 💩
-* Jia Cheng Li :octocat:
+* Jia Cheng Li :octocat: - [My Site](https://jiachengli1999.github.io/IDM-Fall-2020-Web-dev/#/)
 * Yuhao Yang 🛠️	
 * Brian Lu 🐹 
 * Katrina Morgan 🥳
