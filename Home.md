@@ -3,7 +3,7 @@
 * Michelle 🥰
 * Nathan 💩
 * Jia Cheng Li :octocat: - [My Site](https://jiachengli1999.github.io/IDM-Fall-2020-Web-dev/#/)
-* Yuhao Yang 🛠️	
+* Yuhao Yang 🛠️	- [site](https://yy2901.github.io/nyu/dm2193/)
 * Brian Lu 🐹 
 * Katrina Morgan 🥳
 * Jelani 🐙 
