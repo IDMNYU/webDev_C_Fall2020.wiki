@@ -42,3 +42,4 @@ Work must be posted on this page by 6pm Sunday. Use our Slack channel to ask one
 * Brian Lu - [Responses](https://bl2456.github.io/IDM_Web_Dev/#/IDMWeek3)
 * Michelle Yang - [My Response](https://michie740.github.io/web_dev/lee_response/week2)
 * Connor Hester- [My Response](https://connor-hester.github.io/week03/week03final.html)
+* Yuhao Yang - [Res](https://yy2901.github.io/nyu/dm2193/#/week3)
