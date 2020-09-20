@@ -7,7 +7,7 @@
 * Brian Lu 🐹 - [Site](https://bl2456.github.io/IDM_Web_Dev/#/)
 * Katrina Morgan 🥳
 * Jelani 🐙 
-* Weileen Chen 🐼
+* Weileen Chen 🐼 - [My Site](https://weileenchen.github.io/)
 * Hayley 🤪
 * Connor 🥺👉🏼👈🏼 - [My Site](https://connor-hester.github.io/)
 * Micah 🤐
