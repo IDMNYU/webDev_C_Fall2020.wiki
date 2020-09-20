@@ -40,3 +40,4 @@ Work must be posted on this page by 6pm Sunday. Use our Slack channel to ask one
 * Rebecca - [My Vannevar Bush + Tim Berners Lee response](https://rebleo.github.io/nyu/s2020/week02/)
 * Jia Li - [Response to the texts](https://jiachengli1999.github.io/IDM-Fall-2020-Web-dev/#/week3)
 * Brian Lu - [Responses](https://bl2456.github.io/IDM_Web_Dev/#/IDMWeek3)
+* Michelle Yang - [Response](https://michie740.github.io/lee_response/leeyousweetsummersoul.html)
