@@ -1,6 +1,6 @@
 ### Welcome to the Intro to Web Dev - Section C Fall2020 wiki!
 * Rebecca 💬 - [My Great Class Site](http://rebleo.github.io)
-* Michelle 🥰
+* Michelle 🥰 - [My Site](https://michie740.github.io/web_dev/idm_homepage)
 * Nathan 💩
 * Jia Cheng Li :octocat: - [My Site](https://jiachengli1999.github.io/IDM-Fall-2020-Web-dev/#/)
 * Yuhao Yang 🛠️	- [site](https://yy2901.github.io/nyu/dm2193/)
