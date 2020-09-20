@@ -13,7 +13,7 @@
 * Micah 🤐
 * Jaynaba 😗✌️
 * Caroline
-* Victoria Li💗
+* Victoria Li💗 - [Site](https://victoria3352.github.io/)
 * Cayden 🍦
 * Denis 🤺
 * Aron 👻
