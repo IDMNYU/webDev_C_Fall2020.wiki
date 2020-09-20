@@ -9,7 +9,7 @@
 * Jelani 🐙 
 * Weileen Chen 🐼
 * Hayley 🤪
-* Connor 🥺👉🏼👈🏼
+* Connor 🥺👉🏼👈🏼 - [My Site](connor-hester.github.io)
 * Micah 🤐
 * Jaynaba 😗✌️
 * Caroline
