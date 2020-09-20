@@ -12,8 +12,8 @@
 * Connor 🥺👉🏼👈🏼
 * Micah 🤐
 * Jaynaba 😗✌️
-* Caroline 
-*Victoria Li💗
+* Caroline
+* Victoria Li💗
 * Cayden 🍦
 * Denis 🤺
 * Aron 👻
