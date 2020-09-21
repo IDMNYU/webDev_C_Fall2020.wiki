@@ -11,7 +11,7 @@
 * Hayley 🤪
 * Connor 🥺👉🏼👈🏼 - [My Site](https://connor-hester.github.io/)
 * Micah 🤐
-* Jaynaba 😗✌️
+* Jaynaba 😗✌️ [site](https://jaynaba.github.io/)
 * Caroline 🌸 - [My Site](https://csc611.github.io/IDM-2193/#/)
 * Victoria Li💗 - [Site](https://victoria3352.github.io/)
 * Cayden 🍦
