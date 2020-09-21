@@ -50,4 +50,4 @@ Work must be posted on this page by 6pm Sunday. Use our Slack channel to ask one
 * jaynaba [week 3 response](https://jaynaba.github.io/jaynaba.github.io/week3/index.html)
 * Victoria Li [Week 03 response](https://victoria3352.github.io/)
 * Cayden Horne [Responses](https://caydenhorne.github.io/week03/)
-* Denis Ciocan [Week 3 reading response] (https://denisci.github.io/week3.html)
+* Denis Ciocan [Week 3 reading response](https://denisci.github.io/week3.html)
