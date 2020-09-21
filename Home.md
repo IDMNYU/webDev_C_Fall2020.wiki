@@ -6,7 +6,7 @@
 * Yuhao Yang 🛠️	- [site](https://yy2901.github.io/nyu/dm2193/)
 * Brian Lu 🐹 - [Site](https://bl2456.github.io/IDM_Web_Dev/#/)
 * Katrina Morgan 🥳
-* Jelani 🐙 
+* Jelani 🐙 - [My Site](https://jjwhite224.github.io/)
 * Weileen Chen 🐼 - [My Site](https://weileenchen.github.io/)
 * Hayley 🤪
 * Connor 🥺👉🏼👈🏼 - [My Site](https://connor-hester.github.io/)
