@@ -48,3 +48,4 @@ Work must be posted on this page by 6pm Sunday. Use our Slack channel to ask one
 * Nathan Shek - [My text responses](https://ns4185.github.io/Week%203/index.html)
 * Alison Huang - I sent you an email about my homework
 * jaynaba [week 3 response](https://jaynaba.github.io/jaynaba.github.io/week3/index.html)
+* Victoria Li [Week 03 response](https://victoria3352.github.io/)
