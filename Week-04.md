@@ -1,4 +1,5 @@
 #### Class 05 - Monday September 21
+* look at class sites!
 * Discuss Reading Response Sites
 * Intro to CSS
 
