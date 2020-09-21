@@ -49,4 +49,4 @@ Work must be posted on this page by 6pm Sunday. Use our Slack channel to ask one
 * Alison Huang - I sent you an email about my homework
 * jaynaba [week 3 response](https://jaynaba.github.io/jaynaba.github.io/week3/index.html)
 * Victoria Li [Week 03 response](https://victoria3352.github.io/)
-*Cayden Horne [Responses](https://caydenhorne.github.io/week03/)
+* Cayden Horne [Responses](https://caydenhorne.github.io/week03/)
