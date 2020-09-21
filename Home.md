@@ -15,6 +15,6 @@
 * Caroline 🌸 - [My Site](https://csc611.github.io/IDM-2193/#/)
 * Victoria Li💗 - [Site](https://victoria3352.github.io/)
 * Cayden 🍦- [Site](https://caydenhorne.github.io/)
-* Denis 🤺
+* Denis 🤺 - [My Site](https://denisci.github.io/)
 * Aron 👻
 * Alison <3 
