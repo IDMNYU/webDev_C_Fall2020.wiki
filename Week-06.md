@@ -1,4 +1,5 @@
 #### Class 08 - Monday October 5
+* Discuss Interactive Self Portraits
 * Responsive Web 
   * Flex Display
   * Grid Display
