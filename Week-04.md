@@ -12,5 +12,6 @@
 Make a list of your favorite VISUAL artists or designers. Come to class prepared to discuss and start a pair programming project / design thinking presentation.
  
 #### Class 05 - Wednesday September 23
+* Intro to Design - Sitemaps + Wireframes
 * Intro to Design Thinking / Pair Programming Projects
 * Pair programming studio 
