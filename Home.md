@@ -9,7 +9,7 @@
 * Jelani 🐙 - [My Site](https://jjwhite224.github.io/)
 * Weileen Chen 🐼 - [My Site](https://weileenchen.github.io/)
 * Hayley 🤪 - [My Site](https://docs.google.com/document/d/1RIo08Rmt9kXsdRxBDGEIKCEqOYJmviTU85ia-92tRhk/edit?usp=sharing)
-* Connor 🥺👉🏼👈🏼 - [My Site](https://connor-hester.github.io/)
+* Connor 🥺👉🏼👈🏼 - [the void](https://connor-hester.github.io/)
 * Micah 🤐
 * Jaynaba 😗✌️ [site](https://jaynaba.github.io/)
 * Caroline 🌸 - [My Site](https://csc611.github.io/IDM-2193/#/)
