@@ -28,6 +28,9 @@ Your slide deck website must include:
  <li> Code comments that site your sources. </li></ol>
 <li>Post a link to your Design Thinking Presentation Web Site (Slide Deck) .... TBD</li></details>
 
+##### Assignment for Monday
+With your partner work on your presentation. Come to class Monday ready to present your wireframe to the class. Over the weekend do your research - collect images, language and resources to cite. Look into CSS positioning and other resources above to help you code your HTML/CSS slide deck. You'll have time in class to work with your partner and presentations will be on Wednesday.
+
 #### Class 05 - Wednesday September 23
 * Intro to Web Design - Sitemaps + Wireframes
 * Intro to Design Thinking / Pair Programming Projects
