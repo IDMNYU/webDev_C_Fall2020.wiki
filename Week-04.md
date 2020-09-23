@@ -27,6 +27,7 @@ Your slide deck website must include:
   <li>Your site map and wireframe. </li>
  <li> Code comments that site your sources. </li></ol>
 <li>Post a link to your Design Thinking Presentation Web Site (Slide Deck) .... TBD</li></details>
+
 #### Class 05 - Wednesday September 23
 * Intro to Web Design - Sitemaps + Wireframes
 * Intro to Design Thinking / Pair Programming Projects
