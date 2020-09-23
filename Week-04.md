@@ -22,11 +22,10 @@ Your slide deck website must include:
  <ol><li> It's own directory + file path linked from your class site home page. Both students should push the code to their respective repos / sites w/ links to their partner's site. </li>
  <li> Multiple HTML pages controlled by 1 external styling sheet</li>
  <li> Some navigation with links to relative file path to go to the next "slide"</li>
- <li> at least one instance of CSS <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Class_selectors">classes</a> + one <a href="(https://developer.mozilla.org/en-US/docs/Web/CSS/ID_selectors">ID</a> </li>
+ <li> at least one instance of CSS <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Class_selectors">classes</a> + one <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/ID_selectors">ID</a> </li>
  <li> an "images" or "assets" directory to hold your media. An "pages" or "slides" directory to hold your pages.</li>
   <li>Your site map and wireframe. </li>
- <li> Code comments that site your sources. </li></ol>
-<li>Post a link to your Design Thinking Presentation Web Site (Slide Deck) .... TBD</li></details>
+ <li> Code comments that site your sources. </li></ol></details>
 
 ##### Assignment for Monday
 With your partner work on your presentation. Come to class Monday ready to present your wireframe to the class. Over the weekend do your research - collect images, language and resources to cite. Look into CSS positioning and other resources above to help you code your HTML/CSS slide deck. You'll have time in class to work with your partner and presentations will be on Wednesday.
