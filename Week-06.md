@@ -1,8 +1,8 @@
 #### Class 08 - Monday October 5
-* Discuss Interactive Self Portraits
+* Intro to Net Art
 * Responsive Web 
   * Flex Display
-  * Grid Display
+  * Grid Display(?)
 
 ##### [Week 06 resources](https://github.com/IDMNYU/webDev_C_Fall2020/tree/master/week06)
 * Reading to respond: Society of the Spectacle
@@ -13,4 +13,7 @@
 
  
 #### Class 09 - Wednesday September 7
-* CSS Animation
+* Discuss Interactive Self Portraits
+* Responsive Web 
+  * Flex Display
+  * Grid Display
