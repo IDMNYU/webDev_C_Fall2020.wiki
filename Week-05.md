@@ -1,5 +1,13 @@
 #### Class 06 - Monday September 28
 * Design Thinking Presentations
+  1. Denis, Jaynaba + Yuhao
+  2. Brian + Jia
+  3. Michelle + Nathan
+  4. Alison + Connor
+  5. Caroline + Weileen
+  6. Hayley + Victoria
+  7. Cayden + Jelani
+  8. Aron + iPhone2 (jk - Katrina)
 
 ##### [Week 05 resources](https://github.com/IDMNYU/webDev_C_Fall2020/tree/master/week05)
 
