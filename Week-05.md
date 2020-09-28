@@ -14,7 +14,7 @@
   5. Caroline + Weileen
   6. Hayley + Victoria
   7. Cayden + Jelani
-  8. Aron + iPhone2 (jk - Katrina)
+  8. Aron + Katrina
 
 ##### Reading Assignment for Monday
 1. [Web Work - A History of Internet Art](http://oldobjectsnewideas.com/_reading/greene_netart.pdf) - Greene, 2014
