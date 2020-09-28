@@ -4,6 +4,8 @@
 
 ##### [Week 05 resources](https://github.com/IDMNYU/webDev_C_Fall2020/tree/master/week05)
 
+#### Assignment for Wednesday:
+Complete your class slide deck and push it to Github. Everyone in the group should have their presentation pushed to Github in advance of class on Wednesday. Come to class with a loose presentation script. **Practice your presentation** with your partner(s) to ensure it is between 7 and 10 minutes. 
  
 #### Class 07 - Wednesday September 30
 * Design Thinking Presentations
