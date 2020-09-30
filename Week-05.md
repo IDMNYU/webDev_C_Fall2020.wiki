@@ -9,7 +9,7 @@ Complete your class slide deck and push it to Github. Everyone in the group shou
  
 #### Class 07 - Wednesday September 30
 * Design Thinking Presentations
-  1. Denis, Jaynaba + Yuhao
+  1. Denis, Jaynaba + Yuhao [link](https://yy2901.github.io/nyu/dm2193/week5/)
   2. Brian + Jia
   3. Michelle + Nathan
   4. Alison + Connor
