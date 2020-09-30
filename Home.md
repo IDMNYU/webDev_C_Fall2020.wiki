@@ -13,7 +13,7 @@
 * Micah 🤐
 * Jaynaba 😗✌️ [site](https://jaynaba.github.io/)
 * Caroline 🌸 - [My Site](https://csc611.github.io/IDM-2193/#/)
-* Victoria Li💗 - [Site](https://victoria3352.github.io/)
+* Victoria Li💗 - [Site](https://victoria3352.github.io/laurenhom/Hom/index1.html)
 * Cayden 🍦- [Site](https://caydenhorne.github.io/)
 * Denis 🤺 - [My Site](https://denisci.github.io/)
 * Aron 👻 - [my site](https://aw1954.github.io/)
