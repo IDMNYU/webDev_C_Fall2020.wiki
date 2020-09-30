@@ -12,11 +12,11 @@ Complete your class slide deck and push it to Github. Everyone in the group shou
   1. Denis, Jaynaba + Yuhao [link](https://yy2901.github.io/nyu/dm2193/week5/)
   2. Brian + Jia
   3. Michelle + Nathan [link](https://michie740.github.io/web_dev/Russos/bio.html)
-  4. Alison + Connor [link](https://connor-hester.github.io/week04/week04.html)
+  4. Alison + Connor
   5. Caroline + Weileen
   6. Hayley + Victoria
   7. Cayden + Jelani
-  8. Aron + Katrina
+  8. Aron + Katrina [link](https://aw1954.github.io/bencrick/index.html)
 
 ##### Reading Assignment for Monday
 1. [Web Work - A History of Internet Art](http://oldobjectsnewideas.com/_reading/greene_netart.pdf) - Greene, 2014
