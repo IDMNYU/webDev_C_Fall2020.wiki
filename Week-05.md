@@ -14,7 +14,7 @@ Complete your class slide deck and push it to Github. Everyone in the group shou
   3. Michelle + Nathan [link](https://michie740.github.io/web_dev/Russos/russohomepage.html)
   4. Alison + Connor[link](https://connor-hester.github.io/week04/week04.html)
   5. Caroline + Weileen [link](https://weileenchen.github.io/Week04/)
-  6. Hayley + Victoria [link](https://github.io/Victoria3352/laurenhom)
+  6. Hayley + Victoria [link](https://victoria3352.github.io/laurenhom/Hom/index1.html)
   7. Cayden + Jelani
   8. Aron + Katrina [link](https://aw1954.github.io/bencrick/index.html)
 
