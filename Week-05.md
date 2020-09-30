@@ -11,7 +11,7 @@ Complete your class slide deck and push it to Github. Everyone in the group shou
 * Design Thinking Presentations
   1. Denis, Jaynaba + Yuhao [link](https://yy2901.github.io/nyu/dm2193/week5/)
   2. Brian + Jia
-  3. Michelle + Nathan
+  3. Michelle + Nathan [link](https://michie740.github.io/web_dev/Russos/bio.html)
   4. Alison + Connor
   5. Caroline + Weileen
   6. Hayley + Victoria
