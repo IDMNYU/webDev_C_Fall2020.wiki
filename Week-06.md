@@ -1,4 +1,4 @@
-#### Class 09 - Wednesday September 7
+#### Class 09 - Wednesday October 7
 * Intro to Net Art
 * Responsive Web 
   * Flex Display
