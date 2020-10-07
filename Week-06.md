@@ -1,9 +1,10 @@
 #### Class 09 - Wednesday October 7
 * Intro to Net.Art
 * Web Fonts + Gggl Font API
-* Responsive Web 
+* Responsive Web
   * Flex Display
   * Grid Display
+* [Lecture notes]((https://github.com/IDMNYU/webDev_C_Fall2020/blob/master/week06/week06.pdf))
 
 ##### Week 06 resources:
 * [example Flex + Grid code](https://github.com/IDMNYU/webDev_C_Fall2020/tree/master/week06/code)
