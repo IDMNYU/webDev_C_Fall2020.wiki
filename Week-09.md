@@ -1,11 +1,8 @@
-#### Class 12 - Monday October 19
-* Intro to EcmaScript
+#### Class 13 - Monday October 26
 
-##### [Week 09 resources]
-* The Medium is the Message
+##### [Week 10 resources]
 
-##### Assignment for Monday
-* Reading response sites
+##### Assignment for Wednesday
 
  
-#### Class 11 - Wednesday October 21
+#### Class 14 - Wednesday October 28
