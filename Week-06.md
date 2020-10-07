@@ -1,5 +1,5 @@
 #### Class 09 - Wednesday October 7
-* Intro to Net Art
+* Net.Art
 * Responsive Web 
   * Flex Display
   * Grid Display
