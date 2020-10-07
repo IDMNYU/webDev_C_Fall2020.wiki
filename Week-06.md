@@ -1,3 +1,8 @@
+#### Class 09 - Wednesday September 7
+* Intro to Net Art
+* Responsive Web 
+  * Flex Display
+  * Grid Display
 
 ##### [Week 06 resources](https://github.com/IDMNYU/webDev_C_Fall2020/tree/master/week06)
 * Tech readings 
@@ -7,12 +12,7 @@
   
 * Code Exercise - [Flexbox Froggie](https://flexboxfroggy.com/) + [Grid Garden](http://cssgridgarden.com)
 
-
-##### Assignment for Wednesday
+##### Assignment for Monday
 * Interactive Self Portraits
  
-#### Class 09 - Wednesday September 7
-* Intro to Net Art
-* Responsive Web 
-  * Flex Display
-  * Grid Display
+
