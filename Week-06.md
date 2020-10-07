@@ -8,12 +8,11 @@
 * [responsive web links](https://github.com/IDMNYU/webDev_C_Fall2020/tree/master/week05)
 * [MDN on Responsive Web](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Responsive_Design)
 * [Rhizome Net Art Anthology](https://anthology.rhizome.org/)
-  
 * Code Exercises - [Flexbox Froggie](https://flexboxfroggy.com/) + [Grid Garden](http://cssgridgarden.com)
 * CSS Tricks - [Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) + [Grids](https://css-tricks.com/snippets/css/complete-guide-grid/)
 
 ##### Assignment for Monday October 12
-* Using HTML + CSS Flex or Grid display create an interactive artwork. It can be inspired by this week's readings or an interactive self portrait. You could also choose an existing work from art history - graphic design or abstract work - try to recreate it using HTML + CSS.
+* Using Flex and/or Grid display create an interactive artwork. It can be inspired by this week's readings or an interactive self portrait. You could also choose an existing work from art history - graphic design or abstract work - try to recreate it using HTML + CSS. Post a link here. 
 * Read: 
   * [MDN on Viewport](https://developer.mozilla.org/en-US/docs/Mozilla/Mobile/Viewport_meta_tag)
   * [A pixel is not a pixel](https://www.quirksmode.org/blog/archives/2010/04/a_pixel_is_not.html) 
