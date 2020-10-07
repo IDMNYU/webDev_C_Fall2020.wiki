@@ -4,6 +4,7 @@
 * Responsive Web
   * Flex Display
   * Grid Display
+* Image file for the web
 * [Lecture notes](https://github.com/IDMNYU/webDev_C_Fall2020/blob/master/week06/week06.pdf)
 
 ##### Week 06 resources:
