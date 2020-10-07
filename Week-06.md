@@ -10,6 +10,7 @@
 * [Rhizome Net Art Anthology](https://anthology.rhizome.org/)
   
 Code Exercises - [Flexbox Froggie](https://flexboxfroggy.com/) + [Grid Garden](http://cssgridgarden.com)
+* CSS Tricks - [Grids](https://css-tricks.com/snippets/css/complete-guide-grid/)
 
 ##### Assignment for Monday October 12
 * Using HTML + CSS Flex or Grid display create an interactive artwork. It can be inspired by this week's readings or an interactive self portrait. You could also choose an existing work from art history - graphic design or abstract work - try to recreate it using HTML + CSS.
