@@ -1,5 +1,6 @@
 #### Class 09 - Wednesday October 7
-* Net.Art
+* Intro to Net.Art
+* Web Fonts + Gggl Font API
 * Responsive Web 
   * Flex Display
   * Grid Display
