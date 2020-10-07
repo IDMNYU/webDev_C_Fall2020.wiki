@@ -12,7 +12,7 @@
 * CSS Tricks - [Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) + [Grids](https://css-tricks.com/snippets/css/complete-guide-grid/)
 
 ##### Assignment for Monday October 12
-* Using Flex and/or Grid display create an interactive artwork. It can be inspired by this week's readings or an interactive self portrait. You could also choose an existing work from art history - graphic design or abstract work - try to recreate it using HTML + CSS. Push to your Github Pages and post a link here. 
+* Using Flex and/or Grid display create an interactive artwork. It can be inspired by this week's readings or an interactive self portrait. You could also choose an existing work from art history - graphic design or abstract work - try to recreate it using HTML + CSS. Push to your Github Pages and post [a link below](https://github.com/IDMNYU/webDev_C_Fall2020/wiki/Week-06#student-netart-assignments). 
 * Read: 
   * [MDN on Viewport](https://developer.mozilla.org/en-US/docs/Mozilla/Mobile/Viewport_meta_tag)
   * [A pixel is not a pixel](https://www.quirksmode.org/blog/archives/2010/04/a_pixel_is_not.html) 
