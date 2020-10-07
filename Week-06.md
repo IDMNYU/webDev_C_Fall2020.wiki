@@ -16,5 +16,5 @@
 * Read: 
   * [MDN on Viewport](https://developer.mozilla.org/en-US/docs/Mozilla/Mobile/Viewport_meta_tag)
   * [A pixel is not a pixel](https://www.quirksmode.org/blog/archives/2010/04/a_pixel_is_not.html) 
- 
+* Start thinking of ideas for your midterm project
 
