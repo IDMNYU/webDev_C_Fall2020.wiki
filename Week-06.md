@@ -11,7 +11,7 @@
   
 Code Exercises - [Flexbox Froggie](https://flexboxfroggy.com/) + [Grid Garden](http://cssgridgarden.com)
 
-##### Assignment for Monday
+##### Assignment for Monday October 12
 * Interactive Self Portraits
 * Read: 
   * [MDN on Viewport](https://developer.mozilla.org/en-US/docs/Mozilla/Mobile/Viewport_meta_tag)
