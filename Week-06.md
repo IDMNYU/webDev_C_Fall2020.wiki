@@ -4,10 +4,12 @@
   * Flex Display
   * Grid Display
 
-##### [Week 06 resources](https://github.com/IDMNYU/webDev_C_Fall2020/tree/master/week06)
-[MDN on Responsive Web](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Responsive_Design)
+##### Week 06 resources:
+* [responsive web links](https://github.com/IDMNYU/webDev_C_Fall2020/tree/master/week05)
+* [MDN on Responsive Web](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Responsive_Design)
+* [Rhizome Net Art Anthology](https://anthology.rhizome.org/)
   
-* Code Exercise - [Flexbox Froggie](https://flexboxfroggy.com/) + [Grid Garden](http://cssgridgarden.com)
+Code Exercise - [Flexbox Froggie](https://flexboxfroggy.com/) + [Grid Garden](http://cssgridgarden.com)
 
 ##### Assignment for Monday
 * Interactive Self Portraits
