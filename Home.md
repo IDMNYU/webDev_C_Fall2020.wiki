@@ -4,7 +4,7 @@
 * Jia Cheng Li :octocat: - [My Site](https://jiachengli1999.github.io/IDM-Fall-2020-Web-dev/#/)
 * Yuhao Yang 🛠️	- [site](https://yy2901.github.io/nyu/dm2193/)
 * Brian Lu 🐹 - [Site](https://bl2456.github.io/IDM_Web_Dev/#/)
-* Katrina Morgan 🥳 - [my site](https://katrinad2000.github.io/)
+* Katrina Morgan 🥳 - [my site](https://katrinad2000.github.io/WebDevWeek1Site.html)
 * Jelani  [🐙](https://jjwhite224.github.io/)
 * Weileen Chen 🐼 - [My Site](https://weileenchen.github.io/)
 * Hayley 🤪 - [My Site](https://docs.google.com/document/d/1RIo08Rmt9kXsdRxBDGEIKCEqOYJmviTU85ia-92tRhk/edit?usp=sharing)
