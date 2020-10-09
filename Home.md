@@ -7,7 +7,7 @@
 * Katrina Morgan 🥳 - [my site](https://katrinad2000.github.io/WebDevWeek1Site.html)
 * Jelani  [🐙](https://jjwhite224.github.io/)
 * Weileen Chen 🐼 - [My Site](https://weileenchen.github.io/)
-* Hayley 🤪 - [My Site](https://docs.google.com/document/d/1RIo08Rmt9kXsdRxBDGEIKCEqOYJmviTU85ia-92tRhk/edit?usp=sharing)
+* Hayley 🤪 - [My Site](https://hayleymogollon.github.io/)
 * Connor 🥺👉🏼👈🏼 - [the void](https://connor-hester.github.io/)
 * Micah 🤐 - [Site](https://mr5354.github.io/)
 * Jaynaba 😗✌️ [site](https://jaynaba.github.io/)
