@@ -26,3 +26,5 @@
 Alison Huang [Doge](https://ah2260.github.io/pokeball/index.html)
 
 Victoria Li [Doraemon](https://victoria3352.github.io/Doraemon/Doraemon/index.html)
+
+Connor Hester [interactive](https://connor-hester.github.io/netArt/index.html)
