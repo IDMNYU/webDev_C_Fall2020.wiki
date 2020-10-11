@@ -30,3 +30,5 @@ Victoria Li [Doraemon](https://victoria3352.github.io/Doraemon/Doraemon/index.ht
 Connor Hester [interactive](https://connor-hester.github.io/netArt/index.html)
 
 Brian Lu [Composition No. 10 recreation](https://bl2456.github.io/IDM_Web_Dev/#/IDMWeek6)
+
+Yuhao Yang [Goomgle](https://yy2901.github.io/nyu/dm2193/week6/)
