@@ -28,3 +28,5 @@ Alison Huang [Doge](https://ah2260.github.io/pokeball/index.html)
 Victoria Li [Doraemon](https://victoria3352.github.io/Doraemon/Doraemon/index.html)
 
 Connor Hester [interactive](https://connor-hester.github.io/netArt/index.html)
+
+Brian Lu [Composition No. 10 recreation](https://bl2456.github.io/IDM_Web_Dev/#/IDMWeek6)
