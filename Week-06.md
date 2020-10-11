@@ -32,3 +32,5 @@ Connor Hester [interactive](https://connor-hester.github.io/netArt/index.html)
 Brian Lu [Composition No. 10 recreation](https://bl2456.github.io/IDM_Web_Dev/#/IDMWeek6)
 
 Yuhao Yang [Goomgle](https://yy2901.github.io/nyu/dm2193/week6/)
+
+Jia Cheng Li [Pixels?](https://jiachengli1999.github.io/IDM-Fall-2020-Web-dev/#/week6)
