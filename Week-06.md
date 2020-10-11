@@ -23,4 +23,4 @@
 * Start thinking of ideas for your midterm project
 
 ##### Student NET.ART assignments:
-
+Alison Huang [Dog](https://ah2260.github.io/pokeball/index.html)
