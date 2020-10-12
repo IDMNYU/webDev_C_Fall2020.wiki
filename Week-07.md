@@ -1,7 +1,7 @@
 #### Class 10 - Monday October 12
 * Discuss net.art sites
 * CSS Animation
-* Intro to Midterm
+* [Intro to Midterm](https://github.com/IDMNYU/webDev_C_Fall2020/blob/master/week07/mdtrm.pdf)
 
 ##### [Week 07 resources](https://github.com/IDMNYU/webDev_C_Fall2020/tree/master/week06)
 * [MDN on animation name](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-name)
@@ -11,7 +11,7 @@
 * [Background-color change: Alison, Caroline, Denis](http://jsfiddle.net/ypqgx1wv/4/)
 
 ##### Assignment for Wednesday
-* Create a wireframe and sitemap for your midterm project idea. Create a webpage for them. Host at a url on your Github pages. Be prepared to discuss your idea with the class on Wednesday. 
+* Create a wireframe and sitemap for your [midterm project](https://github.com/IDMNYU/webDev_C_Fall2020/blob/master/week07/mdtrm.pdf) idea. Create a webpage for them. Host at a url on your Github pages. Be prepared to discuss your idea with the class on Wednesday. 
 
 ##### Midterm project proposals:
  
