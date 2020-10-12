@@ -11,6 +11,7 @@
 * [Background-color change: Alison, Caroline, Denis](http://jsfiddle.net/ypqgx1wv/4/)
 * [Pulsing shape: Aron, Victoria, Connor](https://css-tricks.com/almanac/properties/a/animation/)
 * [Moving Glowing Text](https://www.w3schools.com/howto/howto_css_glowing_text.asp)
+* [Animation Examples](https://animista.net/play/basic/)
 
 ##### Assignment for Wednesday
 * Create a wireframe and sitemap for your [midterm project](https://github.com/IDMNYU/webDev_C_Fall2020/blob/master/week07/mdtrm.pdf) idea. Create a webpage for them. Host at a url on your Github pages. Be prepared to discuss your idea with the class on Wednesday. 
