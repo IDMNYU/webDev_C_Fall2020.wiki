@@ -4,7 +4,7 @@
 * Intro to Midterm
 
 
-##### [Week 07 resources](https://github.com/IDMNYU/webDev_C_Fall2020/tree/master/week07)
+##### [Week 07 resources](https://github.com/IDMNYU/webDev_C_Fall2020/tree/master/week06)
 
 ##### Assignment for Wednesday
 
