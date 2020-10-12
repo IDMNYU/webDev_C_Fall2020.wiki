@@ -49,4 +49,4 @@ Nathan [Among Us??](https://ns4185.github.io/Interactive_Artwork_Week6/)
 
 Caroline [Pokémon](https://csc611.github.io/idm-2193C/weeks/6/index.html)
 
-Cayden [Cat and Dog] (https://caydenhorne.github.io/week06/)
+Cayden [cat v dog](https://caydenhorne.github.io/week06/)
