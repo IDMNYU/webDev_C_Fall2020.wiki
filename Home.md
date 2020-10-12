@@ -11,7 +11,7 @@
 * Connor 🥺👉🏼👈🏼 - [the void](https://connor-hester.github.io/)
 * Micah 🤐 - [Site](https://mr5354.github.io/)
 * Jaynaba 😗✌️ [site](https://jaynaba.github.io/)
-* Caroline 🌸 - [My Site](https://csc611.github.io/IDM-2193/#/)
+* Caroline 🌸 - [My Site](https://csc611.github.io/idm-2193C/index.html)
 * Victoria Li💗 - [Site](https://victoria3352.github.io/laurenhom/Hom/index1.html)
 * Cayden 🍦- [Site](https://caydenhorne.github.io/)
 * Denis 🤺 - [My Site](https://denisci.github.io/)
