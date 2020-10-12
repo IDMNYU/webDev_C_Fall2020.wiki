@@ -4,6 +4,7 @@
 * Intro to Midterm
 
 ##### [Week 07 resources](https://github.com/IDMNYU/webDev_C_Fall2020/tree/master/week06)
+* [MDN on animation name](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-name)
 * [cubic bezier tool](https://cubic-bezier.com/)
 
 ##### Class CSS animation resources:
