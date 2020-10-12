@@ -41,4 +41,4 @@ Michelle Yang [Interact](https://michie740.github.io/interact/squirrel/)
 
 Jelani - [Art...](https://jjwhite224.github.io/Week%204%20HW/JamBuds.html)
 
-Weileen - [Panda](https://weileenchen.github.io/interactive_art/)
+Weileen Chen - [Panda](https://weileenchen.github.io/interactive_art/)
