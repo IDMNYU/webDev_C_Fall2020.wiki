@@ -7,7 +7,7 @@
 * [cubic bezier tool](https://cubic-bezier.com/)
 
 ##### Class CSS animation resources:
-* [Background-color change](http://jsfiddle.net/ypqgx1wv/4/)
+* [Background-color change: Alison, Caroline, Denis](http://jsfiddle.net/ypqgx1wv/4/)
 
 ##### Assignment for Wednesday
 * Create a wireframe and sitemap for your midterm project idea. Create a webpage for them. Host at a url on your Github pages. Be prepared to discuss your idea with the class on Wednesday. 
