@@ -25,6 +25,7 @@
 * Jia Li [wireframe + sitemap](https://jiachengli1999.github.io/IDM-Fall-2020-Web-dev/#/week7)
 * Nathan [midterm wireframe](https://ns4185.github.io/midterm_project/home.html)
 * Caroline [midterm description](https://csc611.github.io/idm-2193C/weeks/7/index.html)
+* Denis [Midterm Wireframe & Sitemap](https://denisci.github.io/wireframe/home.html)
 
 #### Class 11 - Wednesday October 14
 * Midterm project discussion
