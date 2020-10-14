@@ -18,6 +18,7 @@
 
 ##### Midterm project proposals:
 * Alison [midterm](https://ah2260.github.io/midterm/index.html)
+* Michelle [midterm wireframe](https://michie740.github.io/interact/midtermwireframe/wireframe.html)
 #### Class 11 - Wednesday October 14
 * Midterm project discussion
 * Intro to JS
