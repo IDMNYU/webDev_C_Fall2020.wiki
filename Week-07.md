@@ -30,6 +30,7 @@
 * Connor [Midterm](https://connor-hester.github.io/midterm/midtermIntro.html)
 * Aron [Midterm idea](https://aw1954.github.io/midterm/proposal/midterm.html)
 * Katrina [Midterm proposal](https://katrinad2000.github.io/katrinasmidtermwebdev/index.html)
+* Hayley [Midterm Wireframe](https://hayleymogollon.github.io/week07/wireframe.html)
 #### Class 11 - Wednesday October 14
 * Midterm project discussion
 * Intro to JS
