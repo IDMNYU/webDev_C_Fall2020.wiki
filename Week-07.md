@@ -21,6 +21,8 @@
 * Michelle [midterm wireframe](https://michie740.github.io/interact/midtermwireframe/wireframe.html)
 * Victoria [midterm](https://Victoria3352.github.io/Midterm/Garbage%20Recycling/index.html)
 * Yuhao [link](https://yy2901.github.io/nyu/dm2193/week7/)
+* Weileen [wireframe](https://weileenchen.github.io/midterm_project/)
+
 #### Class 11 - Wednesday October 14
 * Midterm project discussion
 * Intro to JS
