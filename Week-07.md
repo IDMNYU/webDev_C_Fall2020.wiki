@@ -26,7 +26,7 @@
 * Nathan [midterm wireframe](https://ns4185.github.io/midterm_project/home.html)
 * Caroline [midterm description](https://csc611.github.io/idm-2193C/weeks/7/index.html)
 * Denis [Midterm Wireframe & Sitemap](https://denisci.github.io/wireframe/home.html)
-
+* [jay](https://jaynaba.github.io/midterm/wireframe)
 #### Class 11 - Wednesday October 14
 * Midterm project discussion
 * Intro to JS
