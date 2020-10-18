@@ -7,7 +7,7 @@ User Testing
 4. Aron
 5. Hayley
 6. Caroline
-7. Victoria [Midterm](https://github.com/Victoria3352/Midterm/blob/main/GarbageRecycling/index.html
+7. Victoria [Midterm](https://github.com/Victoria3352/Midterm/tree/main/GarbageRecycling)
 8. Jia
 9. Alison
 
