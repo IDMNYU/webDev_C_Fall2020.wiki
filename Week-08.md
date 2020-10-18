@@ -14,7 +14,7 @@ User Testing
 
 #### Class 13 - Wednesday October 21
 Uster Testing:
-1. Yuhao
+1. Yuhao [Three Artists + Projects](https://yy2901.github.io/nyu/dm2193/midterm/)
 2. Katrina
 3. Connor
 4. Cayden
