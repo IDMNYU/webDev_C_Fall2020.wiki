@@ -1,4 +1,5 @@
 #### Class 13 - Monday October 26
+Midterm project critique
 
 ##### [Week 10 resources]
 
