@@ -5,7 +5,12 @@ Midterm project critique
 * stndnt 2
 
 ##### [Week 10 resources] Forthcoming
-* Read - [The Medium is the Massage](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf) - Marshall McLuhan + Quentin Fiore, 1967
-* There will be a programming homework related to the reading. 
+
 #### Class 14 - Wednesday October 28
 * Intro to Native (Vanilla) EcmaScript (JavaScript)
+  * Pair programming exercise
+
+##### Assignment for Monday
+* Take the code from your pair programming exercise and make it your own. 
+* Read - [The Medium is the Massage](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf) - Marshall McLuhan + Quentin Fiore, 1967
+* There will be a programming homework related to the reading due Wednesday.  
