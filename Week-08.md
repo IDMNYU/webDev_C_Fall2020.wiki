@@ -24,3 +24,5 @@ User Testing:
 7. Weileen
 8. Micah
 9. Jelani
+
+#### Final Midterm Projects are due - posted to the Wiki at 11:59 pm Sunday October 25th!
