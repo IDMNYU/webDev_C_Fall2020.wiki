@@ -25,4 +25,5 @@ User Testing:
 8. Micah
 9. Jelani
 
-#### If you want more feedback on your project post a note to the section c_section channel on Slack. Final version of your midterm project is due - [posted to the Wiki](https://github.com/IDMNYU/webDev_C_Fall2020/wiki/Week-09#midterm-projects) at 11:59 pm Sunday October 25th!
+#### Final version of your midterm project is due - [posted to the Wiki](https://github.com/IDMNYU/webDev_C_Fall2020/wiki/Week-09#midterm-projects) at 11:59 pm Sunday October 25th!
+If you want more feedback on your project post a note to the section c_section channel on Slack. 
