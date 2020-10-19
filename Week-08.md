@@ -25,4 +25,4 @@ User Testing:
 8. Micah
 9. Jelani
 
-#### Final Midterm Projects are due - posted to the Wiki at 11:59 pm Sunday October 25th!
+#### Final Midterm Projects are due - [posted to the Wiki](https://github.com/IDMNYU/webDev_C_Fall2020/wiki/Week-09#midterm-projects) at 11:59 pm Sunday October 25th!
