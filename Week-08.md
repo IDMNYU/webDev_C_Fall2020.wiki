@@ -2,7 +2,7 @@
 #### Class 12 - Monday October 19
 User Testing
 1. Brian [Arsenal (Work in Progress)](https://bl2456.github.io/WebDevMidterm/#/)
-2. Denis
+2. Denis [Midterm Wireframe(Now Midterm WIP)](https://denisci.github.io/wireframe/home.html)
 3. Jaynaba
 4. Aron
 5. Hayley [UserTesting](https://hayleymogollon.github.io/week08/)
