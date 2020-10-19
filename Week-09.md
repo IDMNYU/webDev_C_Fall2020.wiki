@@ -7,8 +7,8 @@ Midterm project critique
 ##### [Week 10 resources] Forthcoming
 
 #### Class 14 - Wednesday October 28
-* Intro to Native (Vanilla) EcmaScript (JavaScript)
-  * Pair programming exercise
+* Intro to EcmaScript (JavaScript)
+  * Native (vanilla) JS Pair programming exercise
 
 ##### Assignment for Monday
 * Take the code from your pair programming exercise and make it your own. 
