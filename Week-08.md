@@ -6,7 +6,7 @@ User Testing
 3. Jaynaba
 4. Aron
 5. Hayley [UserTesting](https://hayleymogollon.github.io/week08/)
-6. Caroline
+6. Caroline [portfolio wip](https://csc611.github.io/idm-2193C/weeks/8/index.html)
 7. Victoria [Midterm](https://Victoria3352.github.io/Midterm/GarbageRecycling/index.html)
 8. Jia [Portfolio](https://jiachengli1999.github.io/My_Portfolio/#/)
 9. Alison [midterm](https://ah2260.github.io/midterm2/index.html)
