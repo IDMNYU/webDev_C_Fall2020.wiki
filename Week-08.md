@@ -9,7 +9,7 @@ User Testing
 6. Caroline
 7. Victoria [Midterm](https://Victoria3352.github.io/Midterm/GarbageRecycling/index.html)
 8. Jia [Portfolio](https://jiachengli1999.github.io/My_Portfolio/#/)
-9. Alison
+9. Alison [midterm] (https://ah2260.github.io/midterm2/index.html)
 
 
 #### Class 13 - Wednesday October 21
