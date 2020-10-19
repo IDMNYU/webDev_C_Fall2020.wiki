@@ -1,7 +1,6 @@
 #### Class 13 - Monday October 26
 Midterm project critique
 ##### Midterm projects
-Projects:
 * stdnt 1
 * stndnt 2
 
