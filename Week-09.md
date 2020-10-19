@@ -2,8 +2,8 @@
 Midterm project critique
 ##### Midterm projects
 Projects:
-* 
-*
+* stdnt 1
+* stndnt 2
 
 ##### [Week 10 resources] Forthcoming
 * Read - [The Medium is the Massage](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf) - Marshall McLuhan + Quentin Fiore, 1967
