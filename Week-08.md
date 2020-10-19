@@ -1,11 +1,12 @@
 
 #### Class 12 - Monday October 19
-User Testing
+User Testing Group 1:
 1. Brian [Arsenal (Work in Progress)](https://bl2456.github.io/WebDevMidterm/#/)
-2. Denis [Midterm Wireframe(Now Midterm WIP)](https://denisci.github.io/wireframe/home.html)
+2. Yuhao [Three Artists + Projects](https://yy2901.github.io/nyu/dm2193/midterm/) 
 3. [Jaynaba](https://jaynaba.github.io/usertesting/)
 4. Aron [midterm](https://aw1954.github.io/midterm/midterm.html)
 5. Hayley [UserTesting](https://hayleymogollon.github.io/week08/)
+User Testing Group 2:
 6. Caroline [portfolio wip](https://csc611.github.io/idm-2193C/weeks/8/index.html)
 7. Victoria [Midterm](https://Victoria3352.github.io/Midterm/GarbageRecycling/index.html)
 8. Jia [Portfolio](https://jiachengli1999.github.io/My_Portfolio/#/)
@@ -14,7 +15,7 @@ User Testing
 
 #### Class 13 - Wednesday October 21
 User Testing:
-1. Yuhao [Three Artists + Projects](https://yy2901.github.io/nyu/dm2193/midterm/)
+1. Denis [Midterm Wireframe(Now Midterm WIP)](https://denisci.github.io/wireframe/home.html)
 2. Katrina
 3. Connor
 4. Cayden
