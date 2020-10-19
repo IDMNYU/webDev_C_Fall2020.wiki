@@ -4,7 +4,7 @@ Midterm project critique
 * stdnt 1
 * stndnt 2
 
-##### [Week 10 resources] Forthcoming
+##### [Week 09 resources] Forthcoming
 
 #### Class 14 - Wednesday October 28
 * Intro to EcmaScript (JavaScript)
