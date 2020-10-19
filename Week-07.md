@@ -32,6 +32,7 @@
 * Katrina [Midterm proposal](https://katrinad2000.github.io/katrinasmidtermwebdev/index.html)
 * Hayley [Midterm Wireframe](https://hayleymogollon.github.io/week07/wireframe.html)
 * Brian [Midterm Wireframe/Sitemap](https://docs.google.com/presentation/d/1eNSykI9POIlpfTgiYb27_WeZBwQpJmbMVzW_duAC5OM/edit?usp=sharing)
+* Jelani[Midterm WireFrame](https://jjwhite224.github.io/Midterm/wireframe.html)
 #### Class 11 - Wednesday October 14
 * Midterm project discussion
 * Intro to JS
