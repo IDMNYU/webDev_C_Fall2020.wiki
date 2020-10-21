@@ -19,7 +19,7 @@ User Testing:
 2. Katrina
 3. Connor
 4. Cayden
-5. Nathan [Midterm WIP] (https://ns4185.github.io/midterm_project/home.html)
+5. Nathan [Midterm WIP](https://ns4185.github.io/midterm_project/home.html)
 6. Michelle [User testing](https://michie740.github.io/interact/)
 7. Weileen [Prototype](https://weileenchen.github.io/midterm_project/prototype.html)
 8. Micah
