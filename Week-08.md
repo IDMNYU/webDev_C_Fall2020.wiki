@@ -16,7 +16,7 @@
 #### Class 13 - Wednesday October 21
 User Testing:
 1. Denis [Midterm Wireframe(Now Midterm WIP)](https://denisci.github.io/wireframe/home.html)
-2. Katrina
+2. Katrina [Midterm User Testing](https://katrinad2000.github.io/webdevmidtermsite/index.html)
 3. Connor [Midterm User Test](https://connor-hester.github.io/midterm/index.html)
 4. Cayden
 5. Nathan [Midterm WIP](https://ns4185.github.io/midterm_project/home.html)
