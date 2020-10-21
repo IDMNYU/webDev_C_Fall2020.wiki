@@ -21,7 +21,7 @@ User Testing:
 4. Cayden
 5. Nathan
 6. Michelle [User testing](https://michie740.github.io/interact/)
-7. Weileen
+7. Weileen [Prototype](https://weileenchen.github.io/midterm_project/prototype.html)
 8. Micah
 9. Jelani
 
