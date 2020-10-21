@@ -17,7 +17,7 @@
 User Testing:
 1. Denis [Midterm Wireframe(Now Midterm WIP)](https://denisci.github.io/wireframe/home.html)
 2. Katrina
-3. Connor
+3. Connor [Midterm User Test](https://connor-hester.github.io/midterm/index.html)
 4. Cayden
 5. Nathan [Midterm WIP](https://ns4185.github.io/midterm_project/home.html)
 6. Michelle [User testing](https://michie740.github.io/interact/)
