@@ -1,7 +1,7 @@
 #### Class 13 - Monday October 26
 Midterm project critique
 ##### Midterm projects
-* stdnt 1
+* Jia - [Portfolio](https://jiachengli1999.github.io/My_Portfolio/#/)
 * stndnt 2
 
 ##### [Week 09 resources] Forthcoming
