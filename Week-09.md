@@ -2,7 +2,7 @@
 Midterm project critique
 ##### Midterm projects
 * Jia - [Portfolio](https://jiachengli1999.github.io/My_Portfolio/#/)
-* stndnt 2
+* Michelle - [Midterm](https://michie740.github.io/interact/)
 
 ##### [Week 09 resources] Forthcoming
 
