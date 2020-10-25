@@ -4,6 +4,7 @@ Midterm project critique
 * Jia - [Portfolio](https://jiachengli1999.github.io/My_Portfolio/#/)
 * Michelle - [Midterm](https://michie740.github.io/interact/)
 * Hayley - [Midterm](https://hayleymogollon.github.io/midterm/)
+* Nathan - [Midterm](https://ns4185.github.io/midterm_project/home.html)
 
 ##### [Week 09 resources] Forthcoming
 
