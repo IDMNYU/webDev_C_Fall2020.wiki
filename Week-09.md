@@ -5,7 +5,7 @@ Midterm project critique
 * Michelle - [Midterm](https://michie740.github.io/interact/)
 * Hayley - [Midterm](https://hayleymogollon.github.io/midterm/)
 * Nathan - [Midterm](https://ns4185.github.io/midterm_project/home.html)
-* Victoria - [Midterm](https://Victoria3352.github.io/TrashRecycle/blob/main/TrashRecycle/Page_1.html)
+* Victoria - [Midterm](https://Victoria3352.github.io/TrashRecycle/TrashRecycle/Page_1.html)
 
 ##### [Week 09 resources] Forthcoming
 
