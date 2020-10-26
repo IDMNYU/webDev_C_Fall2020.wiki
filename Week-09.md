@@ -6,6 +6,7 @@ Midterm project critique
 * Hayley - [Midterm](https://hayleymogollon.github.io/midterm/)
 * Nathan - [Midterm](https://ns4185.github.io/midterm_project/home.html)
 * Victoria - [Midterm](https://Victoria3352.github.io/TrashRecycle/TrashRecycle/index.html)
+* Brian - [Midterm](https://bl2456.github.io/WebDevMidterm/#/)
 * Connor- [Midterm](https://connor-hester.github.io/midterm/index.html)
 * Katrina - [midterm](https://katrinad2000.github.io/webdevmidtermsite/index.html)
 * Yuhao - [midterm](https://yy2901.github.io/nyu/dm2193/midterm)
