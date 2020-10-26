@@ -16,6 +16,7 @@ Midterm project critique
 * Jelani - [midterm](https://jjwhite224.github.io/Midterm/Midterm_Final/midterm.html)
 * Denis - [Midterm](https://DenisCi.github.io/wireframe/home.html)
 * [jaynaba](https://jaynaba.github.io/mid/index.html)
+* Cayden [Midterm](https://caydenhorne.github.io/Midterm/)
 
 ##### [Week 09 resources] Forthcoming
 
