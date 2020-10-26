@@ -9,6 +9,7 @@ Midterm project critique
 * Connor- [Midterm](https://connor-hester.github.io/midterm/index.html)
 * Katrina - [midterm](https://katrinad2000.github.io/webdevmidtermsite/index.html)
 * Yuhao - [midterm](https://yy2901.github.io/nyu/dm2193/midterm)
+* Weileen - [Midterm](https://weileenchen.github.io/midterm_project/)
 ##### [Week 09 resources] Forthcoming
 
 #### Class 14 - Wednesday October 28
