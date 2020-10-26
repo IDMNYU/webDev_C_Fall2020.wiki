@@ -15,7 +15,6 @@ Midterm project critique
 * Caroline - [midterm](https://csc611.github.io/idm-2193C/weeks/9/index.html)
 * Jelani - [midterm](https://jjwhite224.github.io/Midterm/Midterm_Final/midterm.html)
 * Denis - [Midterm](https://DenisCi.github.io/wireframe/home.html)
-
 * [jaynaba](https://jaynaba.github.io/mid/index.html)
 
 ##### [Week 09 resources] Forthcoming
