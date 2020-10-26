@@ -11,6 +11,7 @@ Midterm project critique
 * Yuhao - [midterm](https://yy2901.github.io/nyu/dm2193/midterm)
 * Weileen - [Midterm](https://weileenchen.github.io/midterm_project/)
 * Alison - [midterm](https://ah2260.github.io/midterm2/index.html)
+* Aron - [midterm](https://aw1954.github.io/midterm/midterm.html)
 ##### [Week 09 resources] Forthcoming
 
 #### Class 14 - Wednesday October 28
