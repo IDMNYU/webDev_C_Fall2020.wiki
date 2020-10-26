@@ -10,6 +10,7 @@ Midterm project critique
 * Katrina - [midterm](https://katrinad2000.github.io/webdevmidtermsite/index.html)
 * Yuhao - [midterm](https://yy2901.github.io/nyu/dm2193/midterm)
 * Weileen - [Midterm](https://weileenchen.github.io/midterm_project/)
+* Alison - [midterm](https://ah2260.github.io/midterm2/index.html)
 ##### [Week 09 resources] Forthcoming
 
 #### Class 14 - Wednesday October 28
