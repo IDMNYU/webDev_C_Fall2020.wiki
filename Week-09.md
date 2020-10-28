@@ -1,4 +1,4 @@
-#### Class 13 - Monday October 26
+#### Class 14 - Wednesday October 28
 Midterm project critique
 ##### Midterm projects
 * Jia - [Portfolio](https://jiachengli1999.github.io/My_Portfolio/#/)
@@ -19,7 +19,6 @@ Midterm project critique
 * [jaynaba](https://jaynaba.github.io/mid/index.html)
 * Cayden [Midterm](https://caydenhorne.github.io/Midterm/)
 
-##### [Week 09 resources] Forthcoming
 
 #### Class 14 - Wednesday October 28
 * Intro to EcmaScript (JavaScript)
