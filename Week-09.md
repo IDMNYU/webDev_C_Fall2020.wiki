@@ -23,3 +23,4 @@ Midterm project critique
 ##### Assignment for Monday
 * Read - [The Medium is the Massage](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf) - Marshall McLuhan + Quentin Fiore, 1967
 * There will be a reading response / programming homework related to the reading due TBD
+* [The Medium is the Message](https://web.mit.edu/allanmc/www/mcluhan.mediummessage.pdf) - Marshall McLuhan, 1964
