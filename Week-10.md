@@ -1,13 +1,16 @@
 #### Class 15 - Monday November 02
 * Intro to EcmaScript (JavaScript)
-  * Native (vanilla) JS Pair programming exercise
+* Exercise: Native (vanilla) JS Pair programming button 
 
 ##### Assignment for Wednesday
-* Take the code from your pair programming exercise and make it your own. 
+* Read: [How to Apply CSS Styles to Page Elements Using JS](* [Manipulating CSS w/ Vanilla JS](https://medium.com/javascript-in-plain-english/how-to-apply-css-styles-to-page-elements-using-javascript-e6d4a22a40de))
+* With your partner - finish your BUTTON exercise push to Github and post by your names below. Be prepared to look at the code on Wednesday
 
 ##### [Week 10 resources]
 
-##### Assignment for Monday
-
- 
 #### Class 16 - Wednesday November 04
+* Look at the BUTTON code. 
+* The Medium is the Message - Marshall McLuhan
+
+##### Assignment for Monday
+* Using **ONLY** native JS event listeners program a webpage that is a reading response to the Medium is the Massage.  
