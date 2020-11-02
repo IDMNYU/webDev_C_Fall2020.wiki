@@ -11,7 +11,7 @@
 ##### [Week 10 resources]
 
 #### Class 16 - Wednesday November 04
-* Pair programming code studio.
+* Exercise: Native (vanilla) JS Pair programming button 
 * Look at the BUTTON code. 
 
 ##### Assignment for Monday
