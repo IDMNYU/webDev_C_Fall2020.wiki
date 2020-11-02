@@ -16,6 +16,15 @@
 #### Class 16 - Wednesday November 04
 * Exercise: Native (vanilla) JS Pair programming button 
 * Look at the BUTTON code. 
+###### Button pairs:
+1. Denis + Hayley
+2. Victoria + Yuhao
+3. Brian + Jia
+4. Aron + Caroline
+5. Conner + Weileen
+6. Michelle + Nathan
+7. Jaynaba + Katrina
+8. Alison + Jelani 
 
 ##### Assignment for Monday
 * Using **ONLY** native JS event listeners program a webpage that is a reading response to the [McLuhan reading](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf). Push to your class site and post a link [here].
