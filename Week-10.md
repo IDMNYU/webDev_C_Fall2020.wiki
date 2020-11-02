@@ -1,4 +1,5 @@
 #### Class 15 - Monday November 02
+* The Medium is the Message - Marshall McLuhan
 * Intro to EcmaScript (JavaScript)
   * The DOM
 * Exercise: Native (vanilla) JS Pair programming button 
@@ -12,7 +13,6 @@
 
 #### Class 16 - Wednesday November 04
 * Look at the BUTTON code. 
-* The Medium is the Message - Marshall McLuhan
 
 ##### Assignment for Monday
-* Using **ONLY** native JS event listeners program a webpage that is a reading response to the Medium is the Massage.  
+* Using **ONLY** native JS event listeners program a webpage that is a reading response to the McLuhan reading
