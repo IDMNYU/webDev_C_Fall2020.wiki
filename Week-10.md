@@ -3,7 +3,7 @@
 * Exercise: Native (vanilla) JS Pair programming button 
 
 ##### Assignment for Wednesday
-* Read: [How to Apply CSS Styles to Page Elements Using JS](* [Manipulating CSS w/ Vanilla JS](https://medium.com/javascript-in-plain-english/how-to-apply-css-styles-to-page-elements-using-javascript-e6d4a22a40de))
+* Read: [How to Apply CSS Styles to Page Elements Using JS](https://medium.com/javascript-in-plain-english/how-to-apply-css-styles-to-page-elements-using-javascript-e6d4a22a40de))
 * With your partner - finish your BUTTON exercise push to Github and post by your names below. Be prepared to look at the code on Wednesday
 
 ##### [Week 10 resources]
