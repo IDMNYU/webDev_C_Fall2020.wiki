@@ -2,11 +2,11 @@
 * The Medium is the Message - Marshall McLuhan
 * Intro to EcmaScript (JavaScript)
   * The DOM
-* Exercise: Native (vanilla) JS Pair programming button 
+* Exercise: Native (vanilla) JS Pair programming [THE BUTTON](https://vimeo.com/126720159) 
 
 ##### Assignment for Wednesday
 * Read: [How to Apply CSS Styles to Page Elements Using JS](https://medium.com/javascript-in-plain-english/how-to-apply-css-styles-to-page-elements-using-javascript-e6d4a22a40de) 
-* [w3 - what is the DOM?](https://www.w3.org/TR/DOM-Level-1/introduction.html)
+* Read: [w3 - what is the DOM?](https://www.w3.org/TR/DOM-Level-1/introduction.html)
 
 ##### [Week 10 resources]
 
