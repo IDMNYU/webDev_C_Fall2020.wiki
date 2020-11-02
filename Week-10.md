@@ -17,4 +17,4 @@
 * Look at the BUTTON code. 
 
 ##### Assignment for Monday
-* Using **ONLY** native JS event listeners program a webpage that is a reading response to the McLuhan reading
+* Using **ONLY** native JS event listeners program a webpage that is a reading response to the McLuhan reading. Push to your class site and post a link [here].
