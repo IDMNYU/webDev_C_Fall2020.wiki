@@ -10,7 +10,7 @@
 * Read: [How to Apply CSS Styles to Page Elements Using JS](https://medium.com/javascript-in-plain-english/how-to-apply-css-styles-to-page-elements-using-javascript-e6d4a22a40de) 
 * Read: [w3 - what is the DOM?](https://www.w3.org/TR/DOM-Level-1/introduction.html)
 
-##### [Week 10 resources]
+##### [Week 10 resources](https://github.com/IDMNYU/webDev_C_Fall2020/tree/master/week10)
 
 #### Class 16 - Wednesday November 04
 * Exercise: Native (vanilla) JS Pair programming button 
