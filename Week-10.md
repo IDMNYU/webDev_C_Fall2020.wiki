@@ -1,5 +1,6 @@
 #### Class 15 - Monday November 02
 * Intro to EcmaScript (JavaScript)
+  * The DOM
 * Exercise: Native (vanilla) JS Pair programming button 
 
 ##### Assignment for Wednesday
