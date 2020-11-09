@@ -30,4 +30,4 @@
 * Using **ONLY** native JS event listeners program a webpage that is a reading response to the [McLuhan reading](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf). Push to your class site and post a link [here].
 * Brian Lu - [McLuhan Response](https://bl2456.github.io/IDM_Web_Dev_Vanilla/Week10/week10.html)
 * Jia Li - [Response to text](https://jiachengli1999.github.io/The_Medium_is_the_message_response/)
-* Jia Li - [link](https://yy2901.github.io/nyu/dm2193/w10/)
+* Yuhao Yang - [link](https://yy2901.github.io/nyu/dm2193/w10/)
