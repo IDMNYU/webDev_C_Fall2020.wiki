@@ -22,7 +22,7 @@
 3. Brian + Jia
 4. Aron + Caroline
 5. Conner + Weileen
-6. Michelle + Nathan
+6. [Michelle + Nathan](https://ns4185.github.io/button/index.html)
 7. [Jaynaba + Katrina](https://jaynaba.github.io/jsexample/)
 8. Alison + Jelani 
 
