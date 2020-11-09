@@ -23,7 +23,7 @@
 4. Aron + Caroline
 5. Conner + Weileen
 6. Michelle + Nathan
-7. Jaynaba + Katrina
+7. [Jaynaba + Katrina](https://jaynaba.github.io/jsexample/)
 8. Alison + Jelani 
 
 ##### Assignment for Monday
