@@ -28,3 +28,4 @@
 
 ##### Assignment for Monday
 * Using **ONLY** native JS event listeners program a webpage that is a reading response to the [McLuhan reading](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf). Push to your class site and post a link [here].
+* Brian Lu - [McLuhan Response](https://bl2456.github.io/IDM_Web_Dev_Vanilla/Week10/week10.html)
