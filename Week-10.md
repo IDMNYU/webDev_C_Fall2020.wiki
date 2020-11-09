@@ -33,3 +33,4 @@
 * Yuhao Yang - [link](https://yy2901.github.io/nyu/dm2193/w10/)
 * Hayley - [link](https://hayleymogollon.github.io/week11/online.html)
 * [Jelani](https://jjwhite224.github.io/MediumisMassage_HW/MIM.html)
+*[Connor](https://connor-hester.github.io/mediumIsMessage/index.html)
