@@ -32,3 +32,4 @@
 * Jia Li - [Response to text](https://jiachengli1999.github.io/The_Medium_is_the_message_response/)
 * Yuhao Yang - [link](https://yy2901.github.io/nyu/dm2193/w10/)
 * Hayley - [link](https://hayleymogollon.github.io/week11/online.html)
+* Jelani[link](https://jjwhite224.github.io/MediumisMassage_HW/MIM.html)
