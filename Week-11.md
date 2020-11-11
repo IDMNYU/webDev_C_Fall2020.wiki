@@ -11,6 +11,7 @@ Using **ONLY** native JS event listeners program a webpage that is a reading res
 * [Jelani](https://jjwhite224.github.io/MediumisMassage_HW/MIM.html)
 * [Connor](https://connor-hester.github.io/mediumIsMessage/index.html)
 * [jaynaba](https://jaynaba.github.io/week10/)
+* [Weileen] (https://weileenchen.github.io/medium_message/)
  
 #### Class 16 - Wednesday November 11
 * Discuss McLuhan sites
