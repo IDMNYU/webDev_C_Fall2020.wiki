@@ -15,6 +15,7 @@ Using **ONLY** native JS event listeners program a webpage that is a reading res
 * Caroline - [theMediums](https://csc611.github.io/idm-2193C/weeks/11/index.html)
 * Michelle - [medium](https://michie740.github.io/web_dev/mcluhan_response/)
 * Nathan - [Response](https://ns4185.github.io/McLuhan/index.html)
+* Alison - [response](https://ah2260.github.io/article-site/index.html)
  
 #### Class 16 - Wednesday November 11
 * Discuss McLuhan sites
