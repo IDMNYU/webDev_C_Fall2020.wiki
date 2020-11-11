@@ -13,6 +13,6 @@ Using **ONLY** native JS event listeners program a webpage that is a reading res
 
  
 #### Class 16 - Wednesday November 11
-* Look at McLuhan sites
-* Intro to JQuery
-* Intro to pair programming project
+* Discuss McLuhan sites
+* Intro to libraries: quick intro to p5.js in the browser
+* Intro to JQuery + the jq pair programming project
