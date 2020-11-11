@@ -10,7 +10,7 @@ Using **ONLY** native JS event listeners program a webpage that is a reading res
 * Hayley - [link](https://hayleymogollon.github.io/week11/online.html)
 * [Jelani](https://jjwhite224.github.io/MediumisMassage_HW/MIM.html)
 * [Connor](https://connor-hester.github.io/mediumIsMessage/index.html)
-*[jaynaba](https://jaynaba.github.io/week10/)
+* [jaynaba](https://jaynaba.github.io/week10/)
  
 #### Class 16 - Wednesday November 11
 * Discuss McLuhan sites
