@@ -2,7 +2,7 @@
 * [jq](https://api.jquery.com/) pair programming studio
 * Pair programming project pitches
   * [Michelle + Nathan](https://docs.google.com/presentation/d/1i6kb99aERg4yzG17FYw6utfQixPOH58YN8aetgN9cns/edit?usp=sharing)
-  * Caroline + Hayley
+  * Caroline + Hayley [Pitch](https://docs.google.com/presentation/d/1klTDqYG_zRJTSh3_aCHSWHSZV2nxNA9QeG51SPj1qTk/edit?usp=sharing)
   * Jia + Brian [Presentation](https://docs.google.com/presentation/d/1NpjLZ7YoEcd_UldmkgBW-3Jx7yyIveTa9c6RKWkrJjc/edit?usp=sharing)
   * Victoria + Yuhao [link](https://docs.google.com/presentation/d/1Uy-Y3bDWvbYLtxfUhLq8fwyd7QQ6TeWDxN0ZdDSlTrw/edit?usp=sharing)
   * [jaynaba + denis + michah](https://docs.google.com/presentation/d/1lS1TbQ6KkVlpwoCiiujGLZdpNRWPQAQCS6jL_XgmAto/edit?usp=sharing)
