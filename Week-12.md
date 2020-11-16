@@ -1,7 +1,7 @@
 #### Class 17 - Monday November 16
 * [jq](https://api.jquery.com/) pair programming studio
 * Pair programming project pitches
-  * [Michelle + Nathan](https://ns4185.github.io/jqwireframe/)
+  * [Michelle + Nathan](https://docs.google.com/presentation/d/1i6kb99aERg4yzG17FYw6utfQixPOH58YN8aetgN9cns/edit?usp=sharing)
   * Caroline + Hayley
   * Jia + Brian [Presentation](https://docs.google.com/presentation/d/1NpjLZ7YoEcd_UldmkgBW-3Jx7yyIveTa9c6RKWkrJjc/edit?usp=sharing)
   * Victoria + Yuhao [link](https://docs.google.com/presentation/d/1Uy-Y3bDWvbYLtxfUhLq8fwyd7QQ6TeWDxN0ZdDSlTrw/edit?usp=sharing)
