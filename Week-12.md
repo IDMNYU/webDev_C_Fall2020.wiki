@@ -7,5 +7,6 @@
   * Victoria + Yuhao [link](https://docs.google.com/presentation/d/1Uy-Y3bDWvbYLtxfUhLq8fwyd7QQ6TeWDxN0ZdDSlTrw/edit?usp=sharing)
   * [jaynaba + denis + michah](https://docs.google.com/presentation/d/1lS1TbQ6KkVlpwoCiiujGLZdpNRWPQAQCS6jL_XgmAto/edit?usp=sharing)
   * [Connor + Jelani](https://docs.google.com/presentation/d/10ollJk-Ha3BUjqbNHiLNl93-sgxjI1gxyB9X9oZfM04/edit?usp=sharing)
+  * [aron + katrina + cayden](https://docs.google.com/presentation/d/1QEyEmrGeZcjOidhlcdpqEKK5GHY63Kn20AplYUPJpGw/edit?usp=sharing)
 #### Class 18 - Wednesday November 18
 * Pair programming studio
