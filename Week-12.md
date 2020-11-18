@@ -12,3 +12,7 @@
 
 #### Class 18 - Wednesday November 18
 * Pair programming studio
+
+#### HW for Monday
+* Finish you pair JQ project and be prepared to talk about it in class Monday
+* Start thinking of an idea for your final project
