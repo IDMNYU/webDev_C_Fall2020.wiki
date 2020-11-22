@@ -17,3 +17,4 @@
 * Finish you pair JQ project and be prepared to talk about it in class Monday
 * Start thinking of an idea for your final project
 * [Michelle and Nathan](https://michie740.github.io/web_dev/jquerywork/)
+* [Jia + Brian](https://jiachengli1999.github.io/card_matching_game/)
