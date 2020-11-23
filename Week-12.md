@@ -22,3 +22,4 @@
 * [Caroline + Hayley](https://csc611.github.io/idm-2193C/weeks/12/quiz/landing/front_page.html)
 * [Connor + Jelani](https://connor-hester.github.io/jQuery/index.html)
 * [Victoria + Yuhao](https://y.management/nyu/dm2193/jq/)
+* [Cayden + Aron + Katrina](https://aw1954.github.io/jukebox/index.html)
