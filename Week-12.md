@@ -20,3 +20,4 @@
 * [Jia + Brian](https://jiachengli1999.github.io/card_matching_game/)
 * [Weileen + Alison](https://weileenchen.github.io/C_L_O_C_K/)
 * [Caroline + Hayley](https://csc611.github.io/idm-2193C/weeks/12/quiz/landing/front_page.html)
+* [Connor + Jelani](https://connor-hester.github.io/jQuery/index.html)
