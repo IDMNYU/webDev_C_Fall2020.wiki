@@ -23,3 +23,4 @@
 * [Connor + Jelani](https://connor-hester.github.io/jQuery/index.html)
 * [Victoria + Yuhao](https://yy2901.github.io/nyu/dm2193/jq/)
 * [Cayden + Aron + Katrina](https://aw1954.github.io/jukebox/index.html)
+* [jaynaba](https://jaynaba.github.io/jquery/)
