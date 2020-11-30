@@ -10,3 +10,4 @@
 * Aron - [proposal](https://docs.google.com/presentation/d/1CNcqfgZyxkjI4TmOZ3zklSWkv-OMKzOh5Ww_TT_zN0Y/edit?usp=sharing)
 * Yuhao - [link](https://docs.google.com/presentation/d/1dgJPfnUMcOK9qIEvLx-HI6vf6JIuglGQrweEcnm2d0c/edit?usp=sharing)
 * Jelani - [slides](https://jjwhite224.github.io/Final/Final_Presentation/reveal.js-master/index.html)
+* Hayley - [Final Proposal](https://docs.google.com/presentation/d/1bK1687uSTZvolvoCsvHo42BXIDMs0f18u8Xm0KbvOjc/edit?usp=sharing)
