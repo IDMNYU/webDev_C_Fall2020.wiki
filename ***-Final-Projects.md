@@ -13,4 +13,4 @@
 * Hayley - [Final Proposal](https://docs.google.com/presentation/d/1bK1687uSTZvolvoCsvHo42BXIDMs0f18u8Xm0KbvOjc/edit?usp=sharing)
 * Nathan - [proposal](https://docs.google.com/presentation/d/1boiDoyx8D74JHGVolM0-3uLC8_aYl8Nf4B6c8QCxcAw/edit?usp=sharing)
 * Victoria - [proposal](https://docs.google.com/presentation/d/1dJVadciTvBenm6XMTscN8CbpX2Ssu2CV6HYM97srsLU/edit?usp=sharing)
-*Cayden- [Final Project Proposal ](https://docs.google.com/presentation/d/13b2vKDByoj2FXMxoHsmuQ23K45GKpJpWpIP5g948R4c/edit?usp=sharing)
+* Cayden- [Final Project Proposal ](https://docs.google.com/presentation/d/13b2vKDByoj2FXMxoHsmuQ23K45GKpJpWpIP5g948R4c/edit?usp=sharing)
