@@ -11,3 +11,4 @@
 * Yuhao - [link](https://docs.google.com/presentation/d/1dgJPfnUMcOK9qIEvLx-HI6vf6JIuglGQrweEcnm2d0c/edit?usp=sharing)
 * Jelani - [slides](https://jjwhite224.github.io/Final/Final_Presentation/reveal.js-master/index.html)
 * Hayley - [Final Proposal](https://docs.google.com/presentation/d/1bK1687uSTZvolvoCsvHo42BXIDMs0f18u8Xm0KbvOjc/edit?usp=sharing)
+* Nathan - [proposal](https://docs.google.com/presentation/d/1boiDoyx8D74JHGVolM0-3uLC8_aYl8Nf4B6c8QCxcAw/edit?usp=sharing)
