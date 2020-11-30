@@ -9,3 +9,4 @@
 * Denis - [proposal](https://docs.google.com/presentation/d/1MWlkOjdwu2MjZ8ympulsypLE9kNetAntpz5lIDzhjBo/edit#slide=id.gad7685f4d0_0_55)
 * Aron - [proposal](https://docs.google.com/presentation/d/1CNcqfgZyxkjI4TmOZ3zklSWkv-OMKzOh5Ww_TT_zN0Y/edit?usp=sharing)
 * Yuhao - [link](https://docs.google.com/presentation/d/1dgJPfnUMcOK9qIEvLx-HI6vf6JIuglGQrweEcnm2d0c/edit?usp=sharing)
+* Jelani - [slides](https://jjwhite224.github.io/Final/Final_Presentation/reveal.js-master/index.html)
