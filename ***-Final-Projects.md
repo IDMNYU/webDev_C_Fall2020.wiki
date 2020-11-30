@@ -5,3 +5,4 @@
 * Alison - [proposal](https://docs.google.com/presentation/d/1OttNG4ux6wLdsris5zJl1oRCwmb0DBzmPrDKDncKZxg/edit?usp=sharing) 
 * Michelle - [proposal](https://docs.google.com/presentation/d/1CKF7x2UpJwQPsyEDHAoY2T-3iyC6bJ1j1Mb-z5ZpSQY/edit?usp=sharing)
 * Caroline - [proposal](https://docs.google.com/presentation/d/15ZApHUUl4WtRLKCIZnlQLyQph6U7YdLuwfSgH9y9mjg/edit?usp=sharing)
+* Weileen - [proposal](https://docs.google.com/presentation/d/1jE1hyOBW4fdkhIDCDF-iaAyj-NlhdwCU5pIaoeJEcXg/edit?usp=sharing)
