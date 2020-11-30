@@ -7,4 +7,4 @@
 * Caroline - [proposal](https://docs.google.com/presentation/d/15ZApHUUl4WtRLKCIZnlQLyQph6U7YdLuwfSgH9y9mjg/edit?usp=sharing)
 * Weileen - [proposal](https://docs.google.com/presentation/d/1jE1hyOBW4fdkhIDCDF-iaAyj-NlhdwCU5pIaoeJEcXg/edit?usp=sharing)
 * Denis - [proposal](https://docs.google.com/presentation/d/1MWlkOjdwu2MjZ8ympulsypLE9kNetAntpz5lIDzhjBo/edit#slide=id.gad7685f4d0_0_55)
-* Aronn - [proposal](https://docs.google.com/presentation/d/1CNcqfgZyxkjI4TmOZ3zklSWkv-OMKzOh5Ww_TT_zN0Y/edit?usp=sharing)
+* Aron - [proposal](https://docs.google.com/presentation/d/1CNcqfgZyxkjI4TmOZ3zklSWkv-OMKzOh5Ww_TT_zN0Y/edit?usp=sharing)
