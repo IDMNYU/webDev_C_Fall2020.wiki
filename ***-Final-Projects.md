@@ -11,7 +11,7 @@
 * Yuhao - [link](https://docs.google.com/presentation/d/1dgJPfnUMcOK9qIEvLx-HI6vf6JIuglGQrweEcnm2d0c/edit?usp=sharing)
 * Jelani - [slides](https://jjwhite224.github.io/Final/Final_Presentation/reveal.js-master/index.html)
 * Hayley - [Final Proposal](https://docs.google.com/presentation/d/1bK1687uSTZvolvoCsvHo42BXIDMs0f18u8Xm0KbvOjc/edit?usp=sharing)
-* Nathan - [proposal](https://docs.google.com/presentation/d/1boiDoyx8D74JHGVolM0-3uLC8_aYl8Nf4B6c8QCxcAw/edit?usp=sharing) and [final site](https://ns4185.github.io/TheVibeProject/index.html)
+* Nathan - [proposal](https://docs.google.com/presentation/d/1boiDoyx8D74JHGVolM0-3uLC8_aYl8Nf4B6c8QCxcAw/edit?usp=sharing) and final site [The Vibe Project](https://ns4185.github.io/TheVibeProject/index.html)
 * Victoria - [proposal](https://docs.google.com/presentation/d/1dJVadciTvBenm6XMTscN8CbpX2Ssu2CV6HYM97srsLU/edit?usp=sharing)
 * Cayden- [Final Project Proposal ](https://docs.google.com/presentation/d/13b2vKDByoj2FXMxoHsmuQ23K45GKpJpWpIP5g948R4c/edit?usp=sharing)
 * Brian - [proposal](https://docs.google.com/presentation/d/1ZO8DqiKtkIvy1vTkpneP4Vse-9Aqa9KiRQiCo7kPOa8/edit?usp=sharing)
