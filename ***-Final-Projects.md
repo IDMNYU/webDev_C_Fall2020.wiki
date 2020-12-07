@@ -15,4 +15,4 @@
 * Victoria - [proposal](https://docs.google.com/presentation/d/1dJVadciTvBenm6XMTscN8CbpX2Ssu2CV6HYM97srsLU/edit?usp=sharing)
 * Cayden- [Final Project Proposal ](https://docs.google.com/presentation/d/13b2vKDByoj2FXMxoHsmuQ23K45GKpJpWpIP5g948R4c/edit?usp=sharing)
 * Brian - [proposal](https://docs.google.com/presentation/d/1ZO8DqiKtkIvy1vTkpneP4Vse-9Aqa9KiRQiCo7kPOa8/edit?usp=sharing) , [site](https://bl2456.github.io/WebDevFinal/)
-* Connor - [Final](https://connor-hester.github.io/finalProposal/index.html)[Final very much WIP](https://connor-hester.github.io/final/index.html)
+* Connor - [Final](https://connor-hester.github.io/finalProposal/index.html)  [Final very much WIP](https://connor-hester.github.io/final/index.html)
