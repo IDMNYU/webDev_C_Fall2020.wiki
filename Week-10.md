@@ -39,4 +39,4 @@
 * Nathan - [Response](https://ns4185.github.io/McLuhan/index.html)
 * Victoria - [Response](https://victoria3352.github.io/McLuhan/McLuhan/)
 * Denis - [McLuhan Response](https://DenisCi.github.io/week10/index.html)
-* Victoria - [sleep](https://victoria3352.github.io/sleep/Sleep/index.html)
+* Victoria - [sleep](https://victoria3352.github.io/sleep/Sleep/)
