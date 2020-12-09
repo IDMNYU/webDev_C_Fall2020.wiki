@@ -1,6 +1,5 @@
 #### [Final Project Prompt](https://github.com/IDMNYU/webDev_C_Fall2020/tree/master/week13)
 #### Student Work
-* Rebecca - [MY Great Slide presentation](), [Prototype or usertest]() Final Site! [my Great Title Here]()
 * Jia - [proposal](https://docs.google.com/presentation/d/1B465sD1JgnX7yt5Yw8gZpez5XMyHq0ZxCi4sOqGrApE/edit?usp=sharing), [Prototype](https://jiachengli1999.github.io/Shortest_Path_Visualizer/)
 * Alison - [proposal](https://docs.google.com/presentation/d/1OttNG4ux6wLdsris5zJl1oRCwmb0DBzmPrDKDncKZxg/edit?usp=sharing), [final](https://ah2260.github.io/webdev%20final/index.html)
 * Michelle - [proposal](https://docs.google.com/presentation/d/1CKF7x2UpJwQPsyEDHAoY2T-3iyC6bJ1j1Mb-z5ZpSQY/edit?usp=sharing) + [portfolio](https://michie740.github.io/portfolio)
