@@ -6,7 +6,7 @@
 * Michelle - [proposal](https://docs.google.com/presentation/d/1CKF7x2UpJwQPsyEDHAoY2T-3iyC6bJ1j1Mb-z5ZpSQY/edit?usp=sharing) + [portfolio](https://michie740.github.io/portfolio)
 * Caroline - [proposal](https://docs.google.com/presentation/d/15ZApHUUl4WtRLKCIZnlQLyQph6U7YdLuwfSgH9y9mjg/edit?usp=sharing)
 * Weileen - [proposal](https://docs.google.com/presentation/d/1jE1hyOBW4fdkhIDCDF-iaAyj-NlhdwCU5pIaoeJEcXg/edit?usp=sharing) + [project](https://weileenchen.github.io/home.html)
-* Denis - [proposal](https://docs.google.com/presentation/d/1MWlkOjdwu2MjZ8ympulsypLE9kNetAntpz5lIDzhjBo/edit#slide=id.gad7685f4d0_0_55)
+* Denis - [proposal](https://docs.google.com/presentation/d/1MWlkOjdwu2MjZ8ympulsypLE9kNetAntpz5lIDzhjBo/edit#slide=id.gad7685f4d0_0_55) - [Final](https://denisci.github.io/Summer-final/index.html)
 * Aron - [proposal](https://docs.google.com/presentation/d/1CNcqfgZyxkjI4TmOZ3zklSWkv-OMKzOh5Ww_TT_zN0Y/edit?usp=sharing)
 * Yuhao - [link](https://docs.google.com/presentation/d/1dgJPfnUMcOK9qIEvLx-HI6vf6JIuglGQrweEcnm2d0c/edit?usp=sharing) - [test](http://test.yuhao.world.s3-website.us-east-2.amazonaws.com/)
 * Jelani - [slides](https://jjwhite224.github.io/Final/Final_Presentation/reveal.js-master/index.html)
