@@ -2,7 +2,7 @@
 * Michelle 🥰 - [My Site](https://michie740.github.io/web_dev/idm_homepage)
 * Nathan 💩 - [My Site](https://ns4185.github.io/)
 * Jia Cheng Li :octocat: - [My Site](https://jiachengli1999.github.io/IDM-Fall-2020-Web-dev/#/)
-* Yuhao Yang 🛠️	- [site](https://yy2901.github.io/nyu/dm2193/)
+* Yuhao Yang 🛠️	- [site](https://nyu-dm2193-2020-fall.yuhao.world/)
 * Brian Lu 🐹 - [Site](https://bl2456.github.io/IDM_Web_Dev/#/)
 * Katrina Morgan 🥳 - [my site](https://katrinad2000.github.io/WebDevWeek1Site.html)
 * Jelani  [🐙](https://jjwhite224.github.io/)
