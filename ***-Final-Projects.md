@@ -15,5 +15,5 @@
 * Cayden- [Final Project Proposal ](https://docs.google.com/presentation/d/13b2vKDByoj2FXMxoHsmuQ23K45GKpJpWpIP5g948R4c/edit?usp=sharing) , [Final ](https://caydenhorne.github.io/final/index)
 * Brian - [proposal](https://docs.google.com/presentation/d/1ZO8DqiKtkIvy1vTkpneP4Vse-9Aqa9KiRQiCo7kPOa8/edit?usp=sharing) , [site](https://bl2456.github.io/WebDevFinal/)
 * Connor - [Final](https://connor-hester.github.io/finalProposal/index.html), [Final very much WIP](https://connor-hester.github.io/final/index.html), [Final Project](https://connor-hester.github.io/final/index.html) 
-* Katrina - [Final Website](https://katrinad2000.github.io/tmonairsite/about.html)
+* Katrina - [Final Website](https://katrinad2000.github.io/tmonairsite/abouttmonair.html)
 * jaynaba - [og proposal](https://docs.google.com/presentation/d/12iBgKGqL7-MrXyKKCCy8WEd-GEU0xcjECbKUWyG5UmA/edit?usp=sharing), [updated proposal](https://docs.google.com/presentation/d/1Wz6uvXOcaKBb9e2z31D5d2WrrnB-BoaoTTpumkvUHro/edit?usp=sharing), [final final](https://jaynaba.github.io/finalprj/)
